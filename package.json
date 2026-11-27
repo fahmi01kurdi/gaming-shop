@@ -1,0 +1,25 @@
+{
+  "name": "nexa-gaming-shop-fullstack",
+  "version": "1.0.0",
+  "description": "Complete Full-Stack Gaming E-Commerce Platform (Frontend + Backend + Admin Panel)",
+  "main": "backend/server.js",
+  "scripts": {
+    "start": "node backend/server.js",
+    "dev": "node --watch backend/server.js"
+  },
+  "keywords": [
+    "gaming",
+    "ecommerce",
+    "kurdistan",
+    "iraq",
+    "express",
+    "fullstack"
+  ],
+  "author": "Your Agency",
+  "license": "MIT",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2"
+  }
+}
